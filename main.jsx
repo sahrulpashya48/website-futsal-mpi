@@ -9,7 +9,7 @@ import {
 import { supabase, isSupabaseConfigured } from './supabase';
 import './style.css';
 
-const ASSET = '/images/';
+const ASSET = '/';
 const fallbackPlayers = [
   {name:'Irsad', number:null, position:'', generation:''},
   {name:'Sahrul', number:null, position:'', generation:''},
